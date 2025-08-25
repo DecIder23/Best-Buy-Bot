@@ -1,0 +1,37 @@
+{
+  "shipping": {
+    "first_name": "John",
+    "last_name": "Doe",
+    "address_line1": "123 Main Street",
+    "address_line2": "Apt 4B",
+    "city": "New York",
+    "state": "NY",
+    "zip_code": "10001",
+    "phone": "555-123-4567"
+  },
+  "billing": {
+    "use_shipping_address": true,
+    "first_name": "John",
+    "last_name": "Doe",
+    "address_line1": "123 Main Street",
+    "address_line2": "Apt 4B",
+    "city": "New York",
+    "state": "NY",
+    "zip_code": "10001",
+    "phone": "555-123-4567"
+  },
+  "payment": {
+    "card_number": "1234 5678 9012 3456",
+    "expiry_month": "12",
+    "expiry_year": "2028",
+    "cvv": "123",
+    "cardholder_name": "John Doe"
+  },
+  "preferences": {
+    "wait_timeout": 10,
+    "retry_attempts": 3,
+    "auto_proceed": false,
+    "save_screenshots": true,
+    "delivery_method": "shipping"
+  }
+}
